@@ -85,3 +85,13 @@ Seit Version **0.5.11** gibt es SQLab auch für Windows 10 und 11 (x64), bisher 
 | `SQLab_<version>_x64-portable.exe` | ohne Installation starten, etwa von einem Stick; Einstellungen und Lernstände liegen trotzdem im Benutzerprofil |
 
 Die Windows-Dateien sind nicht signiert. Windows SmartScreen warnt deshalb beim ersten Start: **Weitere Informationen → Trotzdem ausführen**. SQLab braucht die WebView2-Laufzeit, die auf Windows 10 und 11 normalerweise vorhanden ist. Automatische Updates gibt es unter Windows noch nicht; neue Versionen bitte von hier neu installieren.
+
+## Linux (Debian 13)
+
+Seit Version **0.6.3** gibt es SQLab auch für Debian 13 (Intel/AMD), bisher nur die Ausgabe für Lernende: `SQLab_<version>_amd64.deb`. Gedacht ist das Paket für die Installation durch die Schul-IT, zum Beispiel auf Rechnern, die mit IServ verwaltet werden. Im Ordner mit der Datei:
+
+```sh
+sudo apt install ./SQLab_<version>_amd64.deb
+```
+
+SQLab sucht unter Linux nicht selbst nach Updates; eine neue Version wird mit demselben Befehl über die alte installiert.
